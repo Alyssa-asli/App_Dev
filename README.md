@@ -1,7 +1,8 @@
 # App_Dev
 My First Repository
+
 # My Favorite Series
-## FPJ's Batang Quiapo
+1. FPJ's Batang Quiapo
 
 ### Favorite Movies 
 1. The Delivery Rider
